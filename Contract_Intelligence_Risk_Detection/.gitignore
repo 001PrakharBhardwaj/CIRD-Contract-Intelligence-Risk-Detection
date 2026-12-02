@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Generated local reports
+reports/*.md
+reports/*.json
+
+# OS files
+.DS_Store
+Thumbs.db
